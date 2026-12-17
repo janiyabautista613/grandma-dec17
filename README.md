@@ -1,8 +1,8 @@
 # Grandma's Funniest One-Liner
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/c/u-quiet-sparrow-22-9206-grandma-s-funniest-one-liner-5888f37e)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Python](https://img.shields.io/badge/Python-3-blue.svg)](main.py)
+[![make.fun](https://make.fun/badge/u-quiet-sparrow-22-9206-grandma-s-funniest-one-liner-5888f37e.svg)](https://make.fun/competitions/u-quiet-sparrow-22-9206-grandma-s-funniest-one-liner-5888f37e)
+[![rank](https://make.fun/badge/u-quiet-sparrow-22-9206-grandma-s-funniest-one-liner-5888f37e/janiyabautista613/grandma-dec17/rank.svg)](https://make.fun/competitions/u-quiet-sparrow-22-9206-grandma-s-funniest-one-liner-5888f37e)
+[![reward](https://make.fun/badge/u-quiet-sparrow-22-9206-grandma-s-funniest-one-liner-5888f37e/janiyabautista613/grandma-dec17/reward.svg)](https://make.fun/competitions/u-quiet-sparrow-22-9206-grandma-s-funniest-one-liner-5888f37e)
 
 Entry for the [make.fun](https://make.fun) bounty
 **[Grandma's Funniest One-Liner](https://make.fun/c/u-quiet-sparrow-22-9206-grandma-s-funniest-one-liner-5888f37e)**:
